@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Vinayy ♡</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="surprise-body">
+
+    <main class="celebration-page">
+
+        <p class="celebration-label">TODAY IS ALL ABOUT YOU ♡</p>
+
+        <h1>happy birthday,<br>
+            <span>vinayy!</span>
+        </h1>
+
+        <p class="celebration-intro">
+            A little celebration for someone who makes life a little more special.
+        </p>
+
+        <div class="birthday-cake">
+            <div class="cake-candles">
+                <span>🕯️</span>
+                <span>🕯️</span>
+                <span>🕯️</span>
+            </div>
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+            <div class="cake-plate"></div>
+        </div>
+
+        <p class="wish-caption">close your eyes, make a wish...</p>
+
+        <button class="wish-button" onclick="makeWish()">
+            MAKE A WISH ♡
+        </button>
+
+        <div class="wish-message" id="wishMessage" hidden>
+            <h2>Here's to you! ♡</h2>
+            <p>
+                May your days be filled with laughter,
+                your dreams find their way to you,
+                and your heart always have a reason to smile.
+            </p>
+            <p class="wish-sign">You deserve all the happiness. ♡</p>
+        </div>
+
+        <p class="celebration-footer">made with love, just for you ♡</p>
+
+    </main>
+
+    <script>
+        function makeWish() {
+            document.getElementById("wishMessage").hidden = false;
+            document.querySelector(".wish-button").hidden = true;
+            document.querySelector(".wish-caption").hidden = true;
+        }
+    </script>
+
+</body>
+</html>

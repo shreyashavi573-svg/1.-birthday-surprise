@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Letter For You ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=DM+Sans:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+
+<body class="letter-body scrapbook-body">
+
+    <div class="scrapbook-hearts" aria-hidden="true">
+        <span>♥</span><span>♥</span><span>♥</span>
+        <span>♥</span><span>♥</span><span>♥</span>
+        <span>♥</span><span>♥</span><span>♥</span>
+        <span>♥</span><span>♥</span><span>♥</span>
+    </div>
+    
+    <main class="scrapbook-page">
+    <div class="letter-floating-decor" aria-hidden="true">
+    <span>♡</span>
+    <span>♥</span>
+    <span>✿</span>
+    <span>💕</span>
+    <span>✧</span>
+    <span>🌸</span>
+    <span>♡</span>
+    <span>❀</span>
+    <span>♥</span>
+    <span>✨</span>
+    </div>
+        <div class="envelope-area" id="envelopeArea">
+            <p class="envelope-caption">A LITTLE SOMETHING JUST FOR YOU ♡</p>
+
+            <button class="scrapbook-envelope" onclick="openLetter()">
+                <span class="envelope-flap"></span>
+                <span class="envelope-heart">♥</span>
+                <span class="envelope-note">open me, babyy ♡</span>
+            </button>
+
+            <p class="envelope-bottom">made with love, only for you</p>
+        </div>
+
+        <section class="scrapbook-paper" id="letterContent" hidden>
+
+            <div class="paper-decoration paper-heart-one">♥</div>
+            <div class="paper-decoration paper-heart-two">♥</div>
+            <div class="paper-decoration paper-heart-three">♥</div>
+
+            <div class="paper-kiss kiss-one">💋</div>
+            <div class="paper-kiss kiss-two">💋</div>
+            <div class="paper-kiss kiss-three">💋</div>
+
+            <div class="couple-doodle">♡<br>☺ ♥ ☺</div>
+
+            <p class="paper-heading">
+                Happy Birthday My<br>
+                favourite person
+            </p>
+
+           
+<div class="letter-words">
+
+    <p>
+        Happiesttt Birthdayyy, Babyyy! 😚💗
+        May God bless you with lots of love, happiness,
+        and good health. I hope this year brings endless
+        happiness and beautiful moments into your life.
+        And you know what? I'm genuinely so lucky to have
+        you in my life. You're the most unexpected person
+        I never thought would become so special to me.
+    </p>
+
+    <p>
+        You're the person who has given me so much love
+        and made me feel incredibly special. I know
+        sometimes I make you feel like you don't treat me
+        well, but honestly, that's not true at all. You're
+        one of the people who has treated me so beautifully.
+        I've become so used to having you in my life that
+        I can't even imagine my days without you.
+        We've had so many fights and arguments, but despite
+        everything, we still choose to stay together. 🤗
+    </p>
+
+    <p>
+        From the day we started texting until now, I've
+        been genuinely so happy with you. You don't even
+        have an idea how much happiness you've brought
+        into my life. You're also the person who makes me
+        laugh the hardest! One of the best things about
+        you is how you make everyone around you laugh.
+        You have such a pure heart, always helping others
+        and making sure the people around you are happy.
+    </p>
+
+    <p>
+        The way you take care of me means so much. Even
+        when I get angry over the smallest things, you
+        never get angry back at me. I realised this even
+        more during Goa. Thank you for making me so happy,
+        for coming into my life, and for making so many
+        moments special. And I'm genuinely sorry for
+        hurting you with my stupid words sometimes.
+        Even after all our arguments, I'm not going
+        anywhere. I'm not going to leave you, and I'm
+        definitely not going to stop fighting with you! 😁🫣
+    </p>
+
+    <p>
+        I'm honestly more excited for your birthday than
+        my own! I've been waiting for this day for so long,
+        and you don't even have an idea how excited I am.
+        I know you always say that you don't like
+        celebrating your birthday, but from this year
+        onwards, you're going to celebrate it! I'll make
+        sure you enjoy every birthday and feel like the
+        happiest person ever.
+    </p>
+
+    <p>
+        I hope you enjoy your special day to the fullest
+        and make lots of beautiful memories. You deserve
+        all the happiness in the world. Thank you for
+        being you, for being a part of my life, and for
+        giving me so many reasons to smile.
+    </p>
+
+    <p>
+        I LOVE YOUUUU A LOTTTTT, BABYYYY! 😚🫂
+        Once again, HAPPIEST BIRTHDAYYYY!
+        I really hope you loved this little surprise. 💗
+    </p>
+
+</div>
+```
+
+
+            <p class="paper-footer">you'll always be my favourite person. ♡</p>
+
+        </section>
+
+    </main>
+
+    <script>
+        function openLetter() {
+    const paper = document.getElementById("letterContent");
+
+    paper.hidden = false;
+    paper.classList.add("scrapbook-paper-open");
+
+    document.getElementById("envelopeArea").hidden = true;
+}
+    </script>
+<div class="letter-next">
+    <p>but wait... there's a little more for you ♡</p>
+
+   <a href="memories.html" class="letter-next-btn" onclick="leavePage(event, this)">
+    NEXT ♡
+</a>
+</div>
+<script src="script.js"></script>
+<script>
+function leavePage(event, link) {
+    event.preventDefault();
+
+    document.body.classList.add("page-leaving");
+
+    setTimeout(() => {
+        window.location.href = link.href;
+    }, 600);
+}
+</script>
+</body>
+</html>
